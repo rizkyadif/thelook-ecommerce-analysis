@@ -17,7 +17,9 @@ SQL (Bigquery), GitHub
 *Analisis pelanggan berdasarkan jumlah order
 
 **Struktur Project**
+```text
 thelook-ecommmerce-analyst/
 ├── sql/
 ├── result/
 └── README.md
+```
