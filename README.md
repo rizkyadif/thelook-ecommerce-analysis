@@ -1,4 +1,4 @@
-**#TheLook Ecommerce Analysis**
+`**#TheLook Ecommerce Analysis**`
 Analisis data e-commerce menggunakan sql di Bigquery untuk memahami tren penjualan, pelanggan, dan kategori produk
 
 **##Tujuan**
